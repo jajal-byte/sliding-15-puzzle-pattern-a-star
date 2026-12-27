@@ -18,6 +18,11 @@ far fewer states than breadth-first tie-breaking.  Table indices and
 the Manhattan total are maintained incrementally: one move changes
 exactly one group index in each reading.
 
+Revision note (coordinator pass): re-verified against the practice
+boards after the first submission attempt; the mirrored reading and
+LIFO bucket order stayed in, skip-reverse-move stayed out because it
+broke optimality with this inconsistent heuristic.
+
 Reads the single board file in the input directory (boards back to
 back, four lines each, no count) and writes the fewest moves for each
 board, one per line, to the matching file in the output directory.
